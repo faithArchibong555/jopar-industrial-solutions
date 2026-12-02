@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -13,6 +14,7 @@ import {
 
 import teamImage from "@/assets/electrical-team.jpg.asset.json";
 import heroImage from "@/assets/industrial-products.jpg.asset.json";
+import heroVideo from "@/assets/videos/jopar-hero-motion.mp4.asset.json";
 import { Button } from "@/components/ui/button";
 import { ContactPrompt } from "@/components/site/SiteElements";
 import { capabilities, industries, productCategories, services } from "@/lib/company";
@@ -43,13 +45,87 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
+  const heroRef = useRef<HTMLElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const section = heroRef.current;
+    const video = videoRef.current;
+    if (!section || !video) return;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reducedMotion) {
+      video.pause();
+      return;
+    }
+
+    let rafId = 0;
+    let scrubbing = false;
+
+    const playAmbient = () => {
+      if (video.paused) {
+        void video.play().catch(() => {});
+      }
+    };
+
+    const syncToScroll = () => {
+      rafId = 0;
+      const rect = section.getBoundingClientRect();
+      const height = rect.height || 1;
+      const progress = Math.min(1, Math.max(0, -rect.top / height));
+      section.style.setProperty("--hero-progress", progress.toFixed(4));
+
+      if (window.scrollY <= 4) {
+        if (scrubbing) {
+          scrubbing = false;
+          playAmbient();
+        }
+        return;
+      }
+
+      scrubbing = true;
+      if (!video.paused) video.pause();
+      if (Number.isFinite(video.duration) && video.duration > 0) {
+        const targetTime = progress * Math.max(0, video.duration - 0.05);
+        if (Math.abs(video.currentTime - targetTime) > 0.04) {
+          video.currentTime = targetTime;
+        }
+      }
+    };
+
+    const onScroll = () => {
+      if (rafId === 0) {
+        rafId = window.requestAnimationFrame(syncToScroll);
+      }
+    };
+
+    playAmbient();
+    syncToScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    video.addEventListener("loadedmetadata", syncToScroll);
+
+    return () => {
+      if (rafId !== 0) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      video.removeEventListener("loadedmetadata", syncToScroll);
+    };
+  }, []);
+
   return (
     <>
-      <section className="home-hero">
-        <img
-          alt="Industrial electrical equipment, drives, and components in a supply warehouse"
+      <section className="home-hero" ref={heroRef}>
+        <video
+          aria-hidden="true"
           className="home-hero-media"
-          src={heroImage.url}
+          loop
+          muted
+          playsInline
+          poster={heroImage.url}
+          preload="auto"
+          ref={videoRef}
+          src={heroVideo.url}
         />
         <div className="hero-content">
           <div className="hero-copy">
