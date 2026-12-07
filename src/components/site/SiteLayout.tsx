@@ -99,7 +99,7 @@ export function SiteFooter() {
         <div className="footer-grid">
           <div>
             <Link aria-label={`${company.name} home`} className="brand-link" to="/">
-              <img alt={company.name} className="footer-brand-logo" src={logo.url} />
+               <img alt={company.name} className="footer-brand-logo" src="/images/jopar-logo.jpg" />
             </Link>
             <p className="footer-tagline">
               A dependable supply and engineering partner for industrial operations, infrastructure,
