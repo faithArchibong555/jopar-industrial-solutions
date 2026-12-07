@@ -42,7 +42,7 @@ function EngineeringPage() {
             <img
               alt="Illustrative electrical inspection and maintenance work at a control panel"
               loading="lazy"
-              src={teamImage.url}
+             src="/images/electrical-team.jpg"
             />
           </div>
           <div className="split-copy">
