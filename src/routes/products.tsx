@@ -12,12 +12,12 @@ import { ContactPrompt, PageIntro } from "@/components/site/SiteElements";
 import { brands, productCategories } from "@/lib/company";
 
 const productImages: Record<string, string> = {
-  "control-panel": controlPanel.url,
-  "industrial-pump": industrialPump.url,
-  "industrial-drive": industrialDrive.url,
-  "industrial-products": industrialProducts.url,
-  "industrial-sensor": industrialSensor.url,
-  "test-instruments": testInstruments.url,
+   "control-panel": "/images/control-panel.jpg",
+  "industrial-pump": "/images/industrial-pump.jpg",
+  "industrial-drive": "/images/industrial-drive.jpg",
+  "industrial-products": "/images/industrial-products.jpg",
+  "industrial-sensor": "/images/industrial-sensor.jpg",
+  "test-instruments": "/images/test-instruments.jpg",
 };
 
 const productAlts: Record<string, string> = {
