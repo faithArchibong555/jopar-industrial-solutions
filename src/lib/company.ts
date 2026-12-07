@@ -87,50 +87,62 @@ export const brands = [
   {
     name: "Schneider Electric",
     focus: "Electrical distribution, protection, and automation components.",
+    image: "/images/oem-schneider-electric.jpg",
   },
   {
     name: "Siemens",
     focus: "Industrial automation, drives, PLCs, and control systems.",
+    image: "/images/oem-siemens.jpg",
   },
   {
     name: "ABB",
     focus: "Industrial motors, drives, electrification, and automation products.",
+    image: "/images/oem-abb.jpg",
   },
   {
     name: "Danfoss",
     focus: "Variable frequency drives, power control, and drive accessories.",
+    image: "/images/oem-danfoss.jpg",
   },
   {
     name: "Grundfos",
     focus: "Industrial and commercial pumping systems and replacement components.",
+    image: "/images/oem-grundfos.jpg",
   },
   {
     name: "Fluke",
     focus: "Electrical test, measurement, and power-quality instruments.",
+    image: "/images/oem-fluke.jpg",
   },
   {
     name: "Endress+Hauser",
     focus: "Process measurement, transmitters, and instrumentation.",
+    image: "/images/oem-endress-hauser.jpg",
   },
   {
     name: "ifm",
     focus: "Industrial sensors, flow and pressure devices, and automation.",
+    image: "/images/oem-ifm.jpg",
   },
   {
     name: "SICK",
     focus: "Detection, identification, and industrial safety sensors.",
+    image: "/images/oem-sick.jpg",
   },
   {
     name: "Pepperl+Fuchs",
     focus: "Sensor technology, interface modules, and hazardous-area solutions.",
+    image: "/images/oem-pepperl-fuchs.jpg",
   },
   {
     name: "Honeywell",
     focus: "Industrial sensing, gas detection, and safety instrumentation.",
+    image: "/images/oem-honeywell.jpg",
   },
   {
     name: "Emerson",
     focus: "Process automation, measurement, and control devices.",
+    image: "/images/oem-emerson.jpg",
   },
 ];
 
@@ -138,47 +150,98 @@ export const industries = [
   {
     title: "Oil, gas & petrochemical",
     description: "Electrical, instrumentation, and rotating-equipment requirements.",
+    image: "/images/industry-refinery-petrochemical.jpg",
+    imageAlt: "Refinery and petrochemical plant towers lit at dusk",
   },
   {
     title: "Breweries & beverages",
     description: "Bottling, process equipment, and plant maintenance.",
+    image: "/images/industry-breweries-beverage.jpg",
+    imageAlt: "Bottles on a conveyor line in a brewery",
   },
   {
     title: "Marine & offshore",
     description: "Marine equipment, pumps, motors, and technical supplies.",
+    image: "/images/industry-marine-offshore.jpg",
+    imageAlt: "Cargo ship alongside port cranes",
   },
   {
     title: "Pharmaceuticals",
     description: "Process utilities, production equipment, and facility systems.",
+    image: "",
+    imageAlt: "Pharmaceutical production environment",
   },
   {
     title: "Construction & infrastructure",
     description: "Electrical materials, project supplies, and installation needs.",
+    image: "/images/industry-construction.jpg",
+    imageAlt: "Site workers in front of a building under construction",
   },
   {
     title: "Power & utilities",
     description: "Generation, distribution, and electrical infrastructure.",
+    image: "/images/industry-power-utilities.jpg",
+    imageAlt: "Power and utilities plant with pipework and cooling equipment",
   },
   {
     title: "Manufacturing & process",
     description: "Production lines, plant maintenance, and operational supply.",
+    image: "/images/industry-manufacturing-process.jpg",
+    imageAlt: "Technicians working at process equipment in a manufacturing plant",
   },
-  { title: "Water & dredging", description: "Pumps, motors, utilities, and marine civil works." },
+  {
+    title: "Water & dredging",
+    description: "Pumps, motors, utilities, and marine civil works.",
+    image: "/images/industry-dredging.jpg",
+    imageAlt: "Dredger discharging material on open water",
+  },
   {
     title: "Mining & quarrying",
     description: "Equipment and replacement parts for processing environments.",
+    image: "/images/industry-mining.jpg",
+    imageAlt: "Excavator and haul truck at a mine site",
   },
   {
     title: "Cement & bulk materials",
     description: "Plant equipment and bulk-material handling requirements.",
+    image: "/images/industry-cement.jpg",
+    imageAlt: "Cement plant with silos and rotary kiln",
   },
   {
     title: "Food & chemical processing",
     description: "Process equipment, packaging, and industrial utilities.",
+    image: "/images/industry-food-beverages.jpg",
+    imageAlt: "Technician inspecting a food and beverage filling line",
   },
   {
     title: "Commercial facilities",
     description: "Building services, power systems, and facility maintenance.",
+    image: "/images/industry-commercial-buildings.jpg",
+    imageAlt: "Modern commercial office building",
+  },
+  {
+    title: "Power generation plants",
+    description: "Generator sets, switchgear, motors, and plant maintenance supply.",
+    image: "/images/industry-power-generation.jpg",
+    imageAlt: "Large generator and pipework inside a power generation plant",
+  },
+  {
+    title: "Fertiliser plants",
+    description: "Process equipment, instrumentation, and rotating-equipment support.",
+    image: "/images/industry-fertiliser.jpg",
+    imageAlt: "Fertiliser plant process towers and storage tank",
+  },
+  {
+    title: "Chemical processing",
+    description: "Process vessels, pumps, instrumentation, and control systems.",
+    image: "/images/industry-chemical-processing.jpg",
+    imageAlt: "Stainless steel reactors in a chemical processing facility",
+  },
+  {
+    title: "Production lines",
+    description: "Automation, control panels, and line maintenance supply.",
+    image: "/images/industry-production-lines.jpg",
+    imageAlt: "Robotic arm and technician at an automated production line",
   },
 ];
 
@@ -191,6 +254,31 @@ export const capabilities = [
   "Technical product identification and specification matching",
   "OEM and compatible replacement-part sourcing",
   "Quotation coordination and procurement assistance",
+];
+
+// Images for the Engineering page capability cards. Same order as `capabilities` above.
+// Leave image as "" to show the placeholder.
+export const capabilityMedia = [
+  {
+    image: "/images/service-electrical-installation.jpg",
+    imageAlt: "Technician working on an electrical distribution panel",
+  },
+  {
+    image: "/images/service-automation-control.jpg",
+    imageAlt: "Technician at industrial automation control screens",
+  },
+  {
+    image: "/images/service-pumps-motors-rotating.jpg",
+    imageAlt: "Technician servicing a pump and motor assembly",
+  },
+  {
+    image: "/images/service-instrumentation-process-control.jpg",
+    imageAlt: "Process instrument fitted to industrial pipework",
+  },
+  { image: "", imageAlt: "Mechanical and plant-maintenance coordination" },
+  { image: "", imageAlt: "Technical product identification and specification matching" },
+  { image: "", imageAlt: "OEM and compatible replacement-part sourcing" },
+  { image: "", imageAlt: "Quotation coordination and procurement assistance" },
 ];
 
 export const principles = [
