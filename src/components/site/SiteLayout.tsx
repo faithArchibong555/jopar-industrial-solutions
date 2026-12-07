@@ -38,7 +38,7 @@ export function SiteHeader() {
       </div>
       <div className="nav-inner">
         <Link aria-label={`${company.name} home`} className="brand-link" to="/">
-          <img alt={company.name} className="brand-logo" src={logo.url} />
+            <img alt={company.name} className="brand-logo" src="/images/jopar-logo.jpg" />
         </Link>
         <nav aria-label="Main navigation" className="nav-links">
           {navigation.map((item) => (
