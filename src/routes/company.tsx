@@ -71,7 +71,7 @@ function CompanyPage() {
             <img
               alt="Industrial technicians working at electrical control equipment"
               loading="lazy"
-              src={teamImage.url}
+               src="/images/electrical-team.jpg"
             />
           </div>
         </div>
