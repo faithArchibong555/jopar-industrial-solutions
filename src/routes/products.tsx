@@ -72,7 +72,7 @@ function ProductsPage() {
                   <img
                     alt={productAlts[item.image] ?? item.imageAlt}
                     loading="lazy"
-                    src={productImages[item.image] ?? industrialProducts.url}
+                     src={productImages[item.image] ?? "/images/industrial-products.jpg"}
                   />
                 </div>
                 <div className="product-content">
