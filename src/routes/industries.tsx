@@ -76,7 +76,7 @@ function IndustriesPage() {
               <img
                 alt="Illustrative industrial production and marine environments"
                 fetchPriority="high"
-                src={industryImage.url}
+               src="/images/industry-environments.jpg"
               />
             </div>
           </div>
