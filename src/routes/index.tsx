@@ -122,10 +122,10 @@ function HomePage() {
           loop
           muted
           playsInline
-          poster={heroImage.url}
+          poster="/images/industrial-products.jpg"
           preload="auto"
           ref={videoRef}
-          src={heroVideo.url}
+          src="/videos/jopar-hero-motion.mp4"
         />
         <div className="hero-content">
           <div className="hero-copy">
@@ -219,7 +219,7 @@ function HomePage() {
             <img
               alt="Technicians inspecting an industrial electrical control cabinet"
               loading="lazy"
-              src={teamImage.url}
+             src="/images/electrical-team.jpg"
             />
           </div>
           <div className="split-copy">
