@@ -115,11 +115,7 @@ function ProductsPage() {
               </article>
             ))}
           </div>
-          <p className="fine-print">
-            Brand names are referenced for product identification only. JOPAR GLOBAL INDUSTRIAL
-            SOLUTIONS LTD does not claim authorised-distributor status unless separately confirmed
-            in writing. Availability and supplier verification are confirmed for each enquiry.
-          </p>
+
         </div>
       </section>
 

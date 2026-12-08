@@ -276,9 +276,6 @@ export const capabilities = [
   "Pumps, motors, and rotating-equipment support",
   "Instrumentation and process-control support",
   "Mechanical and plant-maintenance coordination",
-  "Technical product identification and specification matching",
-  "OEM and compatible replacement-part sourcing",
-  "Quotation coordination and procurement assistance",
 ];
 
 // Images for the Engineering page capability cards. Same order as `capabilities` above.
@@ -304,9 +301,6 @@ export const capabilityMedia = [
     image: "/images/service-mechanical-plant-maintenance.jpg",
     imageAlt: "Technician at pipework carrying out mechanical and plant maintenance",
   },
-  { image: "", imageAlt: "Technical product identification and specification matching" },
-  { image: "", imageAlt: "OEM and compatible replacement-part sourcing" },
-  { image: "", imageAlt: "Quotation coordination and procurement assistance" },
 ];
 
 export const principles = [
