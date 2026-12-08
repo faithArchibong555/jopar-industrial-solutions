@@ -1,4 +1,4 @@
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight, Image as ImageIcon, Phone } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
 import { Button } from "@/components/ui/button";
@@ -55,5 +55,38 @@ export function ContactPrompt({
         </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * Image area with a built-in placeholder.
+ * - Pass a `src` to show the photo.
+ * - Leave `src` empty (or if the file is missing) and a neutral placeholder is shown instead.
+ */
+export function MediaSlot({
+  src,
+  alt,
+  className = "",
+}: {
+  src?: string | undefined;
+  alt: string;
+  className?: string;
+}) {
+  return (
+    <div className={`media-slot ${className}`.trim()}>
+      <span aria-hidden="true" className="media-slot-placeholder">
+        <ImageIcon size={26} strokeWidth={1.5} />
+      </span>
+      {src ? (
+        <img
+          alt={alt}
+          loading="lazy"
+          onError={(event) => {
+            event.currentTarget.style.display = "none";
+          }}
+          src={src}
+        />
+      ) : null}
+    </div>
   );
 }

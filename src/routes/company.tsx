@@ -1,108 +1,122 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CheckCircle2, Handshake, ShieldCheck, Target, Timer } from "lucide-react";
+import {
+  Building2,
+  Cog,
+  Factory,
+  FlaskConical,
+  Fuel,
+  HardHat,
+  Ship,
+  Truck,
+  Waves,
+  Zap,
+} from "lucide-react";
 
-import teamImage from "@/assets/electrical-team.jpg.asset.json";
-import { ContactPrompt, PageIntro } from "@/components/site/SiteElements";
-import { principles } from "@/lib/company";
+import industryImage from "@/assets/industry-environments.jpg.asset.json";
+import { ContactPrompt, MediaSlot, PageIntro } from "@/components/site/SiteElements";
+import { industries } from "@/lib/company";
 
-const principleIcons = [Target, ShieldCheck, Timer, Handshake];
+const industryIcons = [
+  Fuel,
+  Factory,
+  Ship,
+  FlaskConical,
+  HardHat,
+  Zap,
+  Cog,
+  Waves,
+  Truck,
+  Factory,
+  FlaskConical,
+  Building2,
+];
 
 export const Route = createFileRoute("/company")({
   head: () => ({
     meta: [
-      { title: "Company Profile | JOPAR Global Industrial Solutions" },
+      { title: "Industries We Support | JOPAR Global" },
       {
         name: "description",
         content:
-          "Meet JOPAR Global Industrial Solutions, a Nigerian company supporting industrial supply, procurement, and engineering requirements.",
+          "JOPAR Global provides industrial supply, procurement, and engineering support across energy, manufacturing, marine, utilities, infrastructure, and more.",
       },
-      { property: "og:title", content: "Company Profile | JOPAR Global" },
+      { property: "og:title", content: "Industries We Support | JOPAR Global" },
       {
         property: "og:description",
         content:
-          "A Nigerian industrial supply and engineering services partner built around practical support and dependable coordination.",
+          "Industrial procurement and engineering support for diverse operating environments and maintenance teams.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  component: CompanyPage,
+  component: IndustriesPage,
 });
 
-function CompanyPage() {
+function IndustriesPage() {
   return (
     <>
       <PageIntro
-        description="A Nigerian industrial supply, procurement, and engineering services company supporting businesses and technical teams."
-        eyebrow="Company profile"
-        title="A dependable partner for industrial operations."
+        description="Industrial supply, procurement, and engineering support for organisations operating across critical sectors."
+        eyebrow="Industries & project environments"
+        title="Supporting diverse industries."
       />
       <section className="section-block">
-        <div className="content-wrap split-section">
-          <div className="split-copy">
-            <p className="section-kicker">Who we are</p>
-            <h2 className="section-title">Practical support, from specification to supply.</h2>
-            <p>
-              JOPAR GLOBAL INDUSTRIAL SOLUTIONS LTD supports businesses and technical teams with the
-              sourcing of industrial electrical components, equipment, and related solutions that
-              help keep operations productive, safe, and dependable.
-            </p>
-            <p>
-              Our approach is built around understanding the application, identifying suitable
-              products, responding to technical requirements, and coordinating procurement with
-              clear communication from enquiry through delivery.
-            </p>
-            <ul className="check-list">
-              <li>
-                <CheckCircle2 aria-hidden="true" size={18} />
-                Application-led product recommendations
-              </li>
-              <li>
-                <CheckCircle2 aria-hidden="true" size={18} />
-                Specification checks and supplier verification
-              </li>
-              <li>
-                <CheckCircle2 aria-hidden="true" size={18} />
-                Clear coordination through the enquiry process
-              </li>
-            </ul>
+        <div className="content-wrap">
+          <div className="industry-feature">
+            <div className="industry-feature-copy">
+              <p className="section-kicker">Sectors we support</p>
+              <h2>For the work behind every operation.</h2>
+              <p>
+                From production and utilities to infrastructure and marine environments, we
+                coordinate supply and technical support around the needs of each enquiry.
+              </p>
+            </div>
+            <div className="industry-feature-media">
+              <img
+                alt="Illustrative industrial production and marine environments"
+                fetchPriority="high"
+               src="/images/industry-environments.jpg"
+              />
+            </div>
           </div>
-          <div className="split-media">
-            <img
-              alt="Industrial technicians working at electrical control equipment"
-              loading="lazy"
-               src="/images/electrical-team.jpg"
-            />
-          </div>
+          <p className="fine-print">
+            Illustrative industry imagery; not a representation of completed JOPAR projects.
+          </p>
         </div>
       </section>
-
       <section className="section-block section-block--muted">
         <div className="content-wrap">
           <div className="section-header">
-            <p className="section-kicker">Our working principles</p>
-            <h2 className="section-title">How we work with customers and suppliers.</h2>
+            <p className="section-kicker">Operating environments</p>
+            <h2 className="section-title">Requirements vary. The details matter.</h2>
+            <p className="section-lead">
+              Product selection and sourcing are considered against the customer’s specification,
+              operating conditions, and availability.
+            </p>
           </div>
-          <div className="principle-grid">
-            {principles.map((item, index) => {
-              const Icon = principleIcons[index] ?? Target;
+          <div className="industry-grid">
+            {industries.map((industry, index) => {
+              const Icon = industryIcons[index] ?? Factory;
               return (
-                <article className="principle-card" key={item.title}>
-                  <span className="service-icon">
-                    <Icon aria-hidden="true" />
-                  </span>
-                  <h3 className="card-title">{item.title}</h3>
-                  <p className="card-copy">{item.description}</p>
+                <article className="industry-card industry-card--media" key={industry.title}>
+                  <MediaSlot alt={industry.imageAlt} src={industry.image} />
+                  <div className="industry-card-body">
+                    <Icon aria-hidden="true" size={20} />
+                    <div>
+                      <h3>{industry.title}</h3>
+                      <p>{industry.description}</p>
+                    </div>
+                  </div>
                 </article>
               );
             })}
           </div>
         </div>
       </section>
-
       <ContactPrompt
-        description="Tell us about your operation, sourcing need, or technical requirement."
-        title="Let’s discuss what your team needs."
+        description="Tell us which equipment, project, or plant requirement your team is working on."
+        title="Let’s discuss your operating environment."
       />
     </>
   );

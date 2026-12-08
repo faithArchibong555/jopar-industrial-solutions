@@ -16,7 +16,7 @@ import teamImage from "@/assets/electrical-team.jpg.asset.json";
 import heroImage from "@/assets/industrial-products.jpg.asset.json";
 import heroVideo from "@/assets/videos/jopar-hero-motion.mp4.asset.json";
 import { Button } from "@/components/ui/button";
-import { ContactPrompt } from "@/components/site/SiteElements";
+import { ContactPrompt, MediaSlot } from "@/components/site/SiteElements";
 import { capabilities, industries, productCategories, services } from "@/lib/company";
 
 const serviceIcons = [Cable, Handshake, Wrench, Cog];
@@ -285,11 +285,14 @@ function HomePage() {
             {industries.slice(0, 6).map((industry, index) => {
               const Icon = [Factory, Cog, Gauge, ShieldCheck, Wrench, Cable][index] ?? Factory;
               return (
-                <article className="industry-card" key={industry.title}>
-                  <Icon aria-hidden="true" size={19} />
-                  <div>
-                    <h3>{industry.title}</h3>
-                    <p>{industry.description}</p>
+                <article className="industry-card industry-card--media" key={industry.title}>
+                  <MediaSlot alt={industry.imageAlt} src={industry.image} />
+                  <div className="industry-card-body">
+                    <Icon aria-hidden="true" size={19} />
+                    <div>
+                      <h3>{industry.title}</h3>
+                      <p>{industry.description}</p>
+                    </div>
                   </div>
                 </article>
               );

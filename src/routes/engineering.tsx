@@ -2,8 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Settings2, Wrench } from "lucide-react";
 
 import teamImage from "@/assets/electrical-team.jpg.asset.json";
-import { ContactPrompt, PageIntro } from "@/components/site/SiteElements";
-import { capabilities } from "@/lib/company";
+import { ContactPrompt, MediaSlot, PageIntro } from "@/components/site/SiteElements";
+import { capabilities, capabilityMedia } from "@/lib/company";
 
 export const Route = createFileRoute("/engineering")({
   head: () => ({
@@ -82,15 +82,21 @@ function EngineeringPage() {
           </div>
           <div className="capability-grid">
             {capabilities.map((capability, index) => (
-              <article className="capability-card" key={capability}>
-                <span className="capability-icon">
-                  {index % 2 === 0 ? (
-                    <Wrench aria-hidden="true" />
-                  ) : (
-                    <Settings2 aria-hidden="true" />
-                  )}
-                </span>
-                <h3 className="card-title">{capability}</h3>
+              <article className="capability-card capability-card--media" key={capability}>
+                <MediaSlot
+                  alt={capabilityMedia[index]?.imageAlt ?? capability}
+                  src={capabilityMedia[index]?.image}
+                />
+                <div className="capability-card-body">
+                  <span className="capability-icon">
+                    {index % 2 === 0 ? (
+                      <Wrench aria-hidden="true" />
+                    ) : (
+                      <Settings2 aria-hidden="true" />
+                    )}
+                  </span>
+                  <h3 className="card-title">{capability}</h3>
+                </div>
               </article>
             ))}
           </div>

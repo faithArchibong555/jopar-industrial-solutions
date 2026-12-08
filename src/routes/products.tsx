@@ -8,7 +8,7 @@ import industrialProducts from "@/assets/industrial-products.jpg.asset.json";
 import industrialPump from "@/assets/industrial-pump.jpg.asset.json";
 import industrialSensor from "@/assets/industrial-sensor.jpg.asset.json";
 import testInstruments from "@/assets/test-instruments.jpg.asset.json";
-import { ContactPrompt, PageIntro } from "@/components/site/SiteElements";
+import { ContactPrompt, MediaSlot, PageIntro } from "@/components/site/SiteElements";
 import { brands, productCategories } from "@/lib/company";
 
 const productImages: Record<string, string> = {
@@ -105,6 +105,11 @@ function ProductsPage() {
           <div className="brand-grid">
             {brands.map((brand) => (
               <article className="brand-card" key={brand.name}>
+                <MediaSlot
+                  alt={`${brand.name} products`}
+                  className="media-slot--contain"
+                  src={brand.image}
+                />
                 <h3 className="brand-name">{brand.name}</h3>
                 <p className="brand-focus">{brand.focus}</p>
               </article>
