@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 import industryImage from "@/assets/industry-environments.jpg.asset.json";
-import { ContactPrompt, PageIntro } from "@/components/site/SiteElements";
+import { ContactPrompt, MediaSlot, PageIntro } from "@/components/site/SiteElements";
 import { industries } from "@/lib/company";
 
 const industryIcons = [
@@ -99,11 +99,14 @@ function IndustriesPage() {
             {industries.map((industry, index) => {
               const Icon = industryIcons[index] ?? Factory;
               return (
-                <article className="industry-card" key={industry.title}>
-                  <Icon aria-hidden="true" size={20} />
-                  <div>
-                    <h3>{industry.title}</h3>
-                    <p>{industry.description}</p>
+                <article className="industry-card industry-card--media" key={industry.title}>
+                  <MediaSlot alt={industry.imageAlt} src={industry.image} />
+                  <div className="industry-card-body">
+                    <Icon aria-hidden="true" size={20} />
+                    <div>
+                      <h3>{industry.title}</h3>
+                      <p>{industry.description}</p>
+                    </div>
                   </div>
                 </article>
               );
