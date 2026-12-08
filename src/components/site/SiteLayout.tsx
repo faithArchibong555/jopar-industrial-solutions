@@ -120,8 +120,8 @@ export function SiteFooter() {
             <h2 className="footer-title">Contact</h2>
             <div className="footer-contact">
               <a href={`tel:${company.phoneHref}`}>{company.phone}</a>
-              <a href={`mailto:${company.emails[0]?.address ?? "info@joparglobal.com.ng"}`}>
-                {company.emails[0]?.address ?? "info@joparglobal.com.ng"}
+              <a href={`mailto:${company.emails[0]?.address ?? "info@joparglobal.com"}`}>
+                {company.emails[0]?.address ?? "info@joparglobal.com"}
               </a>
               <a href={company.mapUrl} rel="noreferrer" target="_blank">
                 Lagos, Nigeria
@@ -147,4 +147,4 @@ export function SiteFooter() {
       </div>
     </footer>
   );
-}
+} 

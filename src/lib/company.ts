@@ -3,16 +3,16 @@ export const company = {
   shortName: "JOPAR GLOBAL",
   phone: "+234 705 454 8315",
   phoneHref: "+2347054548315",
-  website: "www.joparglobal.org.ng",
+  website: "www.joparglobal.com",
   address:
     "Unit 1 Diamond16 De Avocado Luxury Apartment, Abijo GRA, Ibeju-Lekki, Lagos State, Nigeria",
   mapUrl:
     "https://maps.google.com/?q=Unit+1+Diamond16+De+Avocado+Luxury+Apartment,+Abijo+GRA,+Ibeju-Lekki,+Lagos+State,+Nigeria",
   emails: [
-    { label: "General enquiries", address: "info@joparglobal.com.ng" },
-    { label: "Sales & customer orders", address: "sales@joparglobal.com.ng" },
-    { label: "Administration", address: "admin@joparglobal.com.ng" },
-    { label: "Director’s office", address: "julius@joparglobal.com.ng" },
+    { label: "General enquiries", address: "info@joparglobal.com" },
+    { label: "Sales & customer orders", address: "sales@joparglobal.com" },
+    { label: "Administration", address: "admin@joparglobal.com" },
+    { label: "Director’s office", address: "julius@joparglobal.com" },
   ],
 };
 

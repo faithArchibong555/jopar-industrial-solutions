@@ -105,7 +105,7 @@ function ContactPage() {
             <div className="action-row">
               <Button asChild className="hero-primary">
                 <a
-                  href={`mailto:sales@joparglobal.com.ng?subject=${encodeURIComponent("Industrial RFQ / Supply Enquiry")}`}
+                  href={`mailto:sales@joparglobal.com?subject=${encodeURIComponent("Industrial RFQ / Supply Enquiry")}`}
                 >
                   Email sales <Mail aria-hidden="true" size={16} />
                 </a>
