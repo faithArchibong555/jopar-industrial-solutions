@@ -85,64 +85,89 @@ export const productCategories = [
 
 export const brands = [
   {
-    name: "Schneider Electric",
-    focus: "Electrical distribution, protection, and automation components.",
-    image: "/images/oem-schneider-electric.jpg",
+    name: "Bearings",
+    focus: "Deep groove, angular contact, roller, needle, thrust, and pillow-block bearings for rotating equipment.",
+    image: "/images/oem-bearings.jpg",
   },
   {
-    name: "Siemens",
-    focus: "Industrial automation, drives, PLCs, and control systems.",
-    image: "/images/oem-siemens.jpg",
+    name: "Specialised Pumps",
+    focus: "Chemical process, dosing and metering, peristaltic, magnetic drive, and vacuum pumps.",
+    image: "/images/oem-specialised-pumps.jpg",
   },
   {
-    name: "ABB",
-    focus: "Industrial motors, drives, electrification, and automation products.",
-    image: "/images/oem-abb.jpg",
+    name: "Submersible Pumps",
+    focus: "Borehole, well, sewage, drainage, slurry, and stainless steel submersible pumps.",
+    image: "/images/oem-submersible-pumps.jpg",
   },
   {
-    name: "Danfoss",
-    focus: "Variable frequency drives, power control, and drive accessories.",
-    image: "/images/oem-danfoss.jpg",
+    name: "Industrial Pumps",
+    focus: "Centrifugal, multistage, split-case, diaphragm, gear, lobe, screw, and fire fighting pumps.",
+    image: "/images/oem-industrial-pumps.jpg",
   },
   {
-    name: "Grundfos",
+    name: "Conveyors and Material Handling Systems",
+    focus: "Belt, roller, chain, and screw conveyors, bucket elevators, rollers, and belts and spares.",
+    image: "/images/oem-conveyors-material-handling.jpg",
+  },
+  {
+    name: "Pulleys, Sheaves and Transmission Components",
+    focus: "V-belt, timing, and flat pulleys, sheaves, taper lock bushes, sprockets, drive belts, couplings, and hubs.",
+    image: "/images/oem-pulleys-transmission.jpg",
+  },
+  {
+    name: "Industrial Cables and Accessories",
+    focus: "Industrial cables, cable glands, cable trays, junction boxes, and wiring accessories.",
+    image: "/images/oem-industrial-cables.jpg",
+  },
+  {
+    name: "PLC, Sensors and Automation",
+    focus: "PLC hardware, HMI panels, industrial sensors, and automation accessories.",
+    image: "/images/oem-plc-sensors-automation.jpg",
+  },
+  {
+    name: "Instrumentation and Fluke Meters",
+    focus: "Electrical test and measurement instruments, thermal imagers, and process instrumentation.",
+    image: "/images/oem-instrumentation-fluke.jpg",
+  },
+  {
+    name: "Pneumatic and Hydraulic Spares",
+    focus: "Air preparation units, cylinders, valves, hydraulic hoses, and power-pack spares.",
+    image: "/images/oem-pneumatic-hydraulic.jpg",
+  },
+  {
+    name: "Valves, Pipes and Fittings",
+    focus: "Industrial valves, pipes, flanges, and pipe fittings for process and utility systems.",
+    image: "/images/oem-valves-pipes-fittings.jpg",
+  },
+  {
+    name: "Industrial Motors and Gearboxes",
+    focus: "Industrial electric motors, gearboxes, and associated replacement parts.",
+    image: "/images/oem-motors-gearboxes.jpg",
+  },
+  {
+    name: "Grundfos Pumps and Spares",
     focus: "Industrial and commercial pumping systems and replacement components.",
     image: "/images/oem-grundfos.jpg",
   },
   {
-    name: "Fluke",
-    focus: "Electrical test, measurement, and power-quality instruments.",
-    image: "/images/oem-fluke.jpg",
+    name: "Danfoss Products",
+    focus: "Variable frequency drives, power control, and drive accessories.",
+    image: "/images/oem-danfoss.jpg",
   },
   {
-    name: "Endress+Hauser",
-    focus: "Process measurement, transmitters, and instrumentation.",
-    image: "/images/oem-endress-hauser.jpg",
+    name: "ABB Electrical Products",
+    focus: "Industrial motors, drives, electrification, and automation products.",
+    image: "/images/oem-abb.jpg",
   },
   {
-    name: "ifm",
-    focus: "Industrial sensors, flow and pressure devices, and automation.",
-    image: "/images/oem-ifm.jpg",
+    name: "Siemens Electrical Products",
+    focus: "Industrial automation, drives, PLCs, and control systems.",
+    image: "/images/oem-siemens.jpg",
   },
   {
-    name: "SICK",
-    focus: "Detection, identification, and industrial safety sensors.",
-    image: "/images/oem-sick.jpg",
-  },
-  {
-    name: "Pepperl+Fuchs",
-    focus: "Sensor technology, interface modules, and hazardous-area solutions.",
-    image: "/images/oem-pepperl-fuchs.jpg",
-  },
-  {
-    name: "Honeywell",
-    focus: "Industrial sensing, gas detection, and safety instrumentation.",
-    image: "/images/oem-honeywell.jpg",
-  },
-  {
-    name: "Emerson",
-    focus: "Process automation, measurement, and control devices.",
-    image: "/images/oem-emerson.jpg",
+    name: "Schneider Electric Products",
+    focus: "Electrical distribution, protection, and automation components.",
+    image: "/images/oem-schneider-electric.jpg",
   },
 ];
 
@@ -168,7 +193,7 @@ export const industries = [
   {
     title: "Pharmaceuticals",
     description: "Process utilities, production equipment, and facility systems.",
-    image: "",
+    image: "/images/industry-pharmaceuticals.jpg",
     imageAlt: "Pharmaceutical production environment",
   },
   {
@@ -275,7 +300,10 @@ export const capabilityMedia = [
     image: "/images/service-instrumentation-process-control.jpg",
     imageAlt: "Process instrument fitted to industrial pipework",
   },
-  { image: "", imageAlt: "Mechanical and plant-maintenance coordination" },
+  {
+    image: "/images/service-mechanical-plant-maintenance.jpg",
+    imageAlt: "Technician at pipework carrying out mechanical and plant maintenance",
+  },
   { image: "", imageAlt: "Technical product identification and specification matching" },
   { image: "", imageAlt: "OEM and compatible replacement-part sourcing" },
   { image: "", imageAlt: "Quotation coordination and procurement assistance" },

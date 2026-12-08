@@ -106,7 +106,7 @@ function ProductsPage() {
             {brands.map((brand) => (
               <article className="brand-card" key={brand.name}>
                 <MediaSlot
-                  alt={`${brand.name} products`}
+                  alt={brand.name}
                   className="media-slot--contain"
                   src={brand.image}
                 />

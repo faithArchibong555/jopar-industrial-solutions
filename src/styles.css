@@ -1326,7 +1326,8 @@
 
 /* OEM brand cards: image area above the existing name + text */
 .brand-card .media-slot {
-  height: 9rem;
+  width: 100%;
+  aspect-ratio: 5 / 4;
   margin-bottom: 1.1rem;
   border: 1px solid var(--border);
   border-radius: 0.25rem;
@@ -1336,7 +1337,6 @@
 .brand-card .media-slot--contain img {
   object-fit: contain;
   object-position: center;
-  padding: 0.75rem;
 }
 
 @media (max-width: 480px) {
